@@ -1,4 +1,4 @@
-![Banner](pratik-backposter.png)
+![Banner](pratik-backposter.png?v=2)
 
 <h1 align="center">Pratik Shinde</h1>
 
